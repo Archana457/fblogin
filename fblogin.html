@@ -1,0 +1,98 @@
+Facebook login page
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Facebook Login</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+    }
+
+    .container {
+      width: 350px;
+      margin: 100px auto;
+      background-color: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #1877f2;
+      margin-bottom: 20px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+
+    input[type="submit"] {
+      width: 100%;
+      background-color: #1877f2;
+      color: white;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #155db1;
+    }
+
+    .link {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .link a {
+      color: #1877f2;
+      text-decoration: none;
+    }
+
+    .link a:hover {
+      text-decoration: underline;
+    }
+
+    .create-btn {
+      margin-top: 15px;
+      background-color: #42b72a;
+    }
+
+    .create-btn:hover {
+      background-color: #36a420;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h2>Login to Facebook</h2>
+    <form>
+      <input type="email" placeholder="Email address or phone number" required>
+      <input type="password" placeholder="Password" required>
+      <input type="submit" value="Log In">
+
+      <div class="link">
+        <a href="#">Forgotten password?</a>
+      </div>
+
+      <hr>
+
+      <input type="button" class="create-btn" value="Create New Account">
+    </form>
+  </div>
+
+</body>
+</html>

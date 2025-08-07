@@ -1,0 +1,213 @@
+Wikipedia 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Wikipedia Clone</title>
+  <link rel="icon" href="https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg">
+  <style>
+    body {
+      font-family: sans-serif;
+      background-color: #f5f5f5;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Header */
+    .header {
+      display: flex;
+      align-items: center;
+      background-color: white;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      height: 50px;
+      margin-right: 15px;
+    }
+
+    .search-bar {
+      margin-left: auto;
+      display: flex;
+    }
+
+    .search-bar input[type="text"] {
+      padding: 5px;
+      width: 200px;
+      border: 1px solid #ccc;
+    }
+
+    .search-bar input[type="submit"] {
+      padding: 5px 10px;
+      background-color: #3366cc;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* Layout */
+    .container {
+      display: flex;
+      max-width: 1200px;
+      margin: 20px auto;
+      background-color: white;
+      box-shadow: 0 0 5px #ccc;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      border-right: 1px solid #ccc;
+      padding: 15px;
+      background-color: #f8f9fa;
+    }
+
+    .sidebar h3 {
+      font-size: 14px;
+      margin-top: 0;
+    }
+
+    .sidebar a {
+      display: block;
+      text-decoration: none;
+      color: #0645ad;
+      margin-bottom: 8px;
+      font-size: 14px;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Content */
+    .content {
+      flex-grow: 1;
+      padding: 20px;
+    }
+
+    .content h1 {
+      font-size: 28px;
+      margin-top: 0;
+    }
+
+    .infobox {
+      float: right;
+      width: 250px;
+      margin-left: 20px;
+      font-size: 14px;
+      background-color: #f8f9fa;
+      border: 1px solid #a2a9b1;
+      padding: 10px;
+    }
+
+    .infobox img {
+      width: 100%;
+      height: auto;
+    }
+
+    .infobox table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .infobox td {
+      padding: 5px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    .content p {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #202122;
+    }
+
+    .content h2 {
+      font-size: 20px;
+      margin-top: 30px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      background-color: #f8f9fa;
+      color: #555;
+      border-top: 1px solid #ccc;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <div class="header">
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Wikipedia_wordmark.svg/500px-Wikipedia_wordmark.svg.png" alt="Wikipedia">
+    <form class="search-bar">
+      <input type="text" placeholder="Search Wikipedia">
+      <input type="submit" value="Search">
+    </form>
+  </div>
+
+  <!-- Main container -->
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h3>Navigation</h3>
+      <a href="#">Main Page</a>
+      <a href="#">Contents</a>
+      <a href="#">Current events</a>
+      <a href="#">Random article</a>
+      <a href="#">About Wikipedia</a>
+      <a href="#">Contact us</a>
+    </div>
+
+    <!-- Article Content -->
+    <div class="content">
+      <h1>Wikipedia</h1>
+
+      <!-- Infobox -->
+      <div class="infobox">
+        <img src="https://upload.wikimedia.org/wikipedia/en/8/80/Wikipedia-logo-v2.svg" alt="Wikipedia Logo">
+        <table>
+          <tr>
+            <td><strong>Type</strong></td>
+            <td>Online encyclopedia</td>
+          </tr>
+          <tr>
+            <td><strong>Owner</strong></td>
+            <td>Wikimedia Foundation</td>
+          </tr>
+          <tr>
+            <td><strong>Created by</strong></td>
+            <td>Jimmy Wales, Larry Sanger</td>
+          </tr>
+          <tr>
+            <td><strong>Launched</strong></td>
+            <td>January 15, 2001</td>
+          </tr>
+        </table>
+      </div>
+
+      <p><strong>Wikipedia</strong> is a free, multilingual online encyclopedia written and maintained by a community of volunteers through open collaboration and a wiki-based editing system. It is one of the 10 most visited websites in the world.</p>
+
+      <h2>History</h2>
+      <p>Wikipedia began as a complementary project for Nupedia, a free online English-language encyclopedia whose articles were written by experts and reviewed under a formal process. Wikipedia was launched on January 15, 2001.</p>
+
+      <h2>Features</h2>
+      <p>Wikipedia is hosted by the Wikimedia Foundation and uses the free and open-source MediaWiki software. It contains over 6 million articles in English and is available in over 300 languages.</p>
+
+      <h2>Usage</h2>
+      <p>Wikipedia is used by students, teachers, journalists, and professionals around the world. While it has faced criticism for reliability, it is generally considered a valuable starting point for research and general information.</p>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    This is a clone page for educational purposes. Content is inspired by <a href="https://www.wikipedia.org">Wikipedia</a>.
+  </footer>
+
+</body>
+</html>
